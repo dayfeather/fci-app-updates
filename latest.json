@@ -2,12 +2,12 @@
   "schema_version": 1,
   "product": "FCI_MAINTENANCE_APP",
   "package_name": "com.example.fci",
-  "version_name": "1.1.33",
-  "version_code": 35,
-  "bytes": 25032505,
-  "file_sha256": "336b8da7ccd4afde6aae62f91e05e155c9764c02093cef3c05763b28d364860c",
+  "version_name": "1.1.34",
+  "version_code": 36,
+  "bytes": 25058877,
+  "file_sha256": "3c8d376ec00b774fbacef56280cfb8d58d5d8c7fed9069e1155d43c09d09b787",
   "signer_sha256": "66fb33953643eafec7b0a4ae84f9968e385ba18882a0f5b9c8d36b260365d79b",
   "requires_authentication": true,
-  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.33-35",
-  "notes": "恢復 Demo 的歷史紀錄入口：FCI 透傳頁可進入「採集並上傳歷史紀錄」，直連 FCI 可查看七日電流紀錄。\n保留單台觸發／復歸、全部觸發測試，以及 FCI 線上版本自動檢查與加密下載。\n維護設定草稿、定時回報及獨立 Log 下載入口仍暫時隱藏。\n歷史採集需 DCU 韌體 1.1.20 以上及設備、MQTT 網路正常；實際結果以採集狀態及雲端保存內容為準。\nAPK 簽章與舊版一致。下載需登入獲授權 GitHub 帳號，安裝由 Android 確認。"
+  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.34-36",
+  "notes": "MQTT 雲端監控新增「上傳歷史資料」：在已指派 FCI 卡片直接遠端要求 DCU 採集事件與負載歷史，不需要手機用藍牙連線 DCU。\n\n顯示採集／上傳與雲端保存進度，只有資料完整且快照一致才顯示完成。部分失敗會保留並標示，不會自動重送指令。\n\n新增歷史內容預覽與 ZIP 下載，包含事件 CSV、負載 CSV 與原始 Log；缺測和 0 A 分別顯示。需 DCU 1.1.29 與支援遠端歷史的 STM32 韌體；目前這組 DCU 已更新。"
 }
