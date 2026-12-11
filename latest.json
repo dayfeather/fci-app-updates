@@ -2,12 +2,12 @@
   "schema_version": 1,
   "product": "FCI_MAINTENANCE_APP",
   "package_name": "com.example.fci",
-  "version_name": "1.1.35",
-  "version_code": 37,
-  "bytes": 25058887,
-  "file_sha256": "704e0aae335085983318dedf189939a6a71ec54b5d1e810d6e49a06726620184",
+  "version_name": "1.1.36",
+  "version_code": 38,
+  "bytes": 25102347,
+  "file_sha256": "eb60e2b6f3e6e3f4cb517b6a53fa8ac2d07ad549b89ba45b7e85f3aba1ccbd10",
   "signer_sha256": "66fb33953643eafec7b0a4ae84f9968e385ba18882a0f5b9c8d36b260365d79b",
   "requires_authentication": true,
-  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.35-37",
-  "notes": "App 1.1.35（37）：新增 DCU 的 NB／Ethernet 傳送介面設備讀寫，連線後自動讀取並保留手動讀取按鈕。顯示實際 MQTT 狀態、NB SIM／註冊／訊號及失敗原因；尚未收到 STM32 回報時不顯示已套用。需 DCU 1.1.30 與 STM32 雙通道韌體，舊版或其他未支援設備會停用寫入。Ethernet 與 NTP 原設定分開保存，NTP 仍為草稿。本次已驗證 NB 自主 MQTT 上報及切回 Ethernet，測試後保留 Ethernet 模式。"
+  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.36-38",
+  "notes": "App 1.1.36（38）：修正 NB／Ethernet 入口被展示模式隱藏。連線 DCU 後，在「DCU 設定」右上角直接按「NB／Ethernet」，即可讀取、套用傳送介面與查看實際 MQTT 狀態。這是獨立正式入口，不需要開啟實驗功能；NTP 草稿、Log 測試及其他原本隱藏項目仍保持隱藏。一般展示版本入口與相容性 10 項測試通過，靜態檢查無問題。"
 }
