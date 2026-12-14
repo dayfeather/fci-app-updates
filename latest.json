@@ -2,12 +2,12 @@
   "schema_version": 1,
   "product": "FCI_MAINTENANCE_APP",
   "package_name": "com.example.fci",
-  "version_name": "1.1.36",
-  "version_code": 38,
-  "bytes": 25102347,
-  "file_sha256": "eb60e2b6f3e6e3f4cb517b6a53fa8ac2d07ad549b89ba45b7e85f3aba1ccbd10",
+  "version_name": "1.1.37",
+  "version_code": 39,
+  "bytes": 25111812,
+  "file_sha256": "4e68506e5732a959b50cbfd2bf5e1edac98b4f817366971c0c1f5cfc691f192d",
   "signer_sha256": "66fb33953643eafec7b0a4ae84f9968e385ba18882a0f5b9c8d36b260365d79b",
   "requires_authentication": true,
-  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.36-38",
-  "notes": "App 1.1.36（38）：修正 NB／Ethernet 入口被展示模式隱藏。連線 DCU 後，在「DCU 設定」右上角直接按「NB／Ethernet」，即可讀取、套用傳送介面與查看實際 MQTT 狀態。這是獨立正式入口，不需要開啟實驗功能；NTP 草稿、Log 測試及其他原本隱藏項目仍保持隱藏。一般展示版本入口與相容性 10 項測試通過，靜態檢查無問題。"
+  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.37-39",
+  "notes": "App 1.1.37（39）：雲端監控新增實際上報通道、設備設定通道、MQTT 狀態與最後上報時間。NB 通道在設備有最新回報時顯示 SIM、網路註冊、附著及 CSQ 訊號值；過期或中斷資料不再顯示為即時狀態。舊版設備未回報的欄位顯示尚未上報。網頁監控同步更新。"
 }
