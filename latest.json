@@ -2,12 +2,12 @@
   "schema_version": 1,
   "product": "FCI_MAINTENANCE_APP",
   "package_name": "com.example.fci",
-  "version_name": "1.1.37",
-  "version_code": 39,
-  "bytes": 25111812,
-  "file_sha256": "4e68506e5732a959b50cbfd2bf5e1edac98b4f817366971c0c1f5cfc691f192d",
+  "version_name": "1.1.38",
+  "version_code": 40,
+  "bytes": 25139886,
+  "file_sha256": "ffc21c21d99323312b9e8605635efee0a4f43cfd1e14b17dc2f4682aee9cf6d3",
   "signer_sha256": "66fb33953643eafec7b0a4ae84f9968e385ba18882a0f5b9c8d36b260365d79b",
   "requires_authentication": true,
-  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.37-39",
-  "notes": "App 1.1.37（39）：雲端監控新增實際上報通道、設備設定通道、MQTT 狀態與最後上報時間。NB 通道在設備有最新回報時顯示 SIM、網路註冊、附著及 CSQ 訊號值；過期或中斷資料不再顯示為即時狀態。舊版設備未回報的欄位顯示尚未上報。網頁監控同步更新。"
+  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.38-40",
+  "notes": "App 1.1.38（40）：手機直接連 FCI 的設定頁上方新增「持續量測電流」卡片。搭配自製 TPC_T025B00099 韌體 1.0.7，提供開始／停止、讀回確認、約每秒更新、ADC 異常及過期值顯示。離頁嘗試停止，FCI 藍牙斷線也會停止；原單次讀取保留。不支援的設備只探測功能，不寫入私有控制。量測精度仍需感測器與實際電流校正。開關／畫面 6 項測試通過；新元件與測試靜態檢查無問題。此次未安裝到使用者裝置，請自行雲端更新 App 與 FCI。"
 }
