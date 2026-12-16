@@ -2,12 +2,12 @@
   "schema_version": 1,
   "product": "FCI_MAINTENANCE_APP",
   "package_name": "com.example.fci",
-  "version_name": "1.1.42",
-  "version_code": 44,
-  "bytes": 25163703,
-  "file_sha256": "c572b5ce0671b17bf0cce58c2e5afbbbb901f44ccc29d8fcf5325e159d1e723f",
+  "version_name": "1.1.43",
+  "version_code": 45,
+  "bytes": 25166393,
+  "file_sha256": "ed972f973d159cade45c7d9fc0a8a6a7020766a857e52b591a807a4ff1a9f466",
   "signer_sha256": "66fb33953643eafec7b0a4ae84f9968e385ba18882a0f5b9c8d36b260365d79b",
   "requires_authentication": true,
-  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.42-44",
-  "notes": "user 的 FCI 介面同步新版：與 dev 共用頁面，保留設備連線、自動讀取、全部讀取、版本及即時狀態、支援設備的持續量測電流。參數僅供查看，隱藏所有參數寫入、同步時間、開發工具及韌體更新入口；dev 保留編輯功能。20 項介面與回歸測試通過。"
+  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.43-45",
+  "notes": "登入頁自動檢查 App 更新：開啟即偵測雲端版本，有新版時顯示下載按鈕，不需要先登入或連線 DCU。保留手動檢查、離線重試，檢查失敗不影響登入。下載仍使用原本獲授權的 GitHub 頁面，安裝由 Android 確認。14 項測試通過。"
 }
