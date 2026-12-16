@@ -2,12 +2,12 @@
   "schema_version": 1,
   "product": "FCI_MAINTENANCE_APP",
   "package_name": "com.example.fci",
-  "version_name": "1.1.41",
-  "version_code": 43,
-  "bytes": 25155975,
-  "file_sha256": "e130c0300ef5f68f2db3d0e79ee14779207d68d993bc2643ca3cbc150091841b",
+  "version_name": "1.1.42",
+  "version_code": 44,
+  "bytes": 25163703,
+  "file_sha256": "c572b5ce0671b17bf0cce58c2e5afbbbb901f44ccc29d8fcf5325e159d1e723f",
   "signer_sha256": "66fb33953643eafec7b0a4ae84f9968e385ba18882a0f5b9c8d36b260365d79b",
   "requires_authentication": true,
-  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.41-43",
-  "notes": "對調登入後功能：dev 使用安裝／調整，user 使用巡檢；密碼維持原本設定。驗證兩組帳號各自導向的首頁及登出流程。"
+  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.42-44",
+  "notes": "user 的 FCI 介面同步新版：與 dev 共用頁面，保留設備連線、自動讀取、全部讀取、版本及即時狀態、支援設備的持續量測電流。參數僅供查看，隱藏所有參數寫入、同步時間、開發工具及韌體更新入口；dev 保留編輯功能。20 項介面與回歸測試通過。"
 }
