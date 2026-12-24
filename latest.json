@@ -2,12 +2,12 @@
   "schema_version": 1,
   "product": "FCI_MAINTENANCE_APP",
   "package_name": "com.example.fci",
-  "version_name": "1.1.47",
-  "version_code": 49,
-  "bytes": 25221210,
-  "file_sha256": "eeacf97738f5f6f42b3a1cd759978fe15b72a2c0c8f2afae3d0fd7599a777807",
+  "version_name": "1.1.48",
+  "version_code": 50,
+  "bytes": 25222623,
+  "file_sha256": "af9dbaeecf75083e74d14b4ab1b237eaca99eb32dd2ad7a4bc2f7ae489820abd",
   "signer_sha256": "66fb33953643eafec7b0a4ae84f9968e385ba18882a0f5b9c8d36b260365d79b",
   "requires_authentication": true,
-  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.47-49",
-  "notes": "FCI 韌體線上更新現在會讀取設備的晶片身分。已驗證的 TPC_T025B00099 磁簧板可查詢專用韌體 1.0.14+4；其他同名板依其原有更新管道檢查。"
+  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.48-50",
+  "notes": "FCI 韌體更新支援 TPC_T025B00040 磁簧板的專用版本。選擇設備後，App 依保存的晶片身分取得對應的韌體索引；00040 可查到 1.0.14+4，00099 也可繼續查詢自己的發布檔。"
 }
