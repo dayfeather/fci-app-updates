@@ -2,12 +2,12 @@
   "schema_version": 1,
   "product": "FCI_MAINTENANCE_APP",
   "package_name": "com.example.fci",
-  "version_name": "1.1.45",
-  "version_code": 47,
-  "bytes": 25208760,
-  "file_sha256": "1976fe26d579090ab4fc0d85b06ba8e932017e8d94be4bad4c8003947db3caf6",
+  "version_name": "1.1.46",
+  "version_code": 48,
+  "bytes": 25218658,
+  "file_sha256": "75f895381dbd357fb3e11947897ec1592f96f040087c53f196a0904558a7e566",
   "signer_sha256": "66fb33953643eafec7b0a4ae84f9968e385ba18882a0f5b9c8d36b260365d79b",
   "requires_authentication": true,
-  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.45-47",
-  "notes": "FCI 修改序號後自動重啟提示。搭配 FCI 韌體 1.0.11，寫入確認後由 FCI 自行重啟，重新掃描即可看到新名稱。舊版韌體仍提示手動重啟。"
+  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.46-48",
+  "notes": "FCI 直連設定頁新增喚醒、觸發測試與復歸。維護帳號可直接對已連線的 FCI 送出指令，並核對設備回應。手機連線時不自動播放喚醒燈號。"
 }
