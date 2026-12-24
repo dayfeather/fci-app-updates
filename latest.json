@@ -2,12 +2,12 @@
   "schema_version": 1,
   "product": "FCI_MAINTENANCE_APP",
   "package_name": "com.example.fci",
-  "version_name": "1.1.46",
-  "version_code": 48,
-  "bytes": 25218658,
-  "file_sha256": "75f895381dbd357fb3e11947897ec1592f96f040087c53f196a0904558a7e566",
+  "version_name": "1.1.47",
+  "version_code": 49,
+  "bytes": 25221210,
+  "file_sha256": "eeacf97738f5f6f42b3a1cd759978fe15b72a2c0c8f2afae3d0fd7599a777807",
   "signer_sha256": "66fb33953643eafec7b0a4ae84f9968e385ba18882a0f5b9c8d36b260365d79b",
   "requires_authentication": true,
-  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.46-48",
-  "notes": "FCI 直連設定頁新增喚醒、觸發測試與復歸。維護帳號可直接對已連線的 FCI 送出指令，並核對設備回應。手機連線時不自動播放喚醒燈號。"
+  "release_url": "https://github.com/dayfeather/DCU/releases/tag/app-v1.1.47-49",
+  "notes": "FCI 韌體線上更新現在會讀取設備的晶片身分。已驗證的 TPC_T025B00099 磁簧板可查詢專用韌體 1.0.14+4；其他同名板依其原有更新管道檢查。"
 }
